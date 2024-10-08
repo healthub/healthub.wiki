@@ -29,5 +29,6 @@ Welcome to the healthub wiki!
 ![Static Badge](https://img.shields.io/badge/Press-Room-Green)
 ![Static Badge](https://img.shields.io/badge/Blog-blue)
 ![Static Badge](https://img.shields.io/badge/Events-blue)
+![Static Badge](https://img.shields.io/badge/Contacts-blue)
 
 ---
