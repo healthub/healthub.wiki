@@ -7,7 +7,7 @@ Welcome to the healthub wiki!
 ![Static Badge](https://img.shields.io/badge/Status-Page-Green)
 ![Static Badge](https://img.shields.io/badge/Help-Center-Green)
 ![Static Badge](https://img.shields.io/badge/Download-Page-Green)
-![Static Badge](https://img.shields.io/badge/FAQ-Page-Green)
+[![Static Badge](https://img.shields.io/badge/FAQ-Page-Green)](https://github.com/healthub/healthub/wiki/FAQ-Page)
 ![Static Badge](https://img.shields.io/badge/Security-blue)
 
 ---
