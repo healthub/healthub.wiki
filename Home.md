@@ -27,7 +27,7 @@ Welcome to the healthub wiki!
 ![Static Badge](https://img.shields.io/badge/Careers-Page-Green)
 ![Static Badge](https://img.shields.io/badge/Brand-Resources-Green)
 ![Static Badge](https://img.shields.io/badge/Press-Room-Green)
-[![Static Badge](https://img.shields.io/badge/Blog-blue)](https://github.com/healthub/healthub/wiki/Contacts)
+[![Static Badge](https://img.shields.io/badge/Blog-blue)](https://medium.com/@hhealthub)
 ![Static Badge](https://img.shields.io/badge/Events-blue)
 [![Static Badge](https://img.shields.io/badge/Contacts-blue)](https://github.com/healthub/healthub/wiki/Contacts)
 
