@@ -32,3 +32,6 @@ Welcome to the healthub wiki!
 [![Static Badge](https://img.shields.io/badge/Contacts-blue)](https://github.com/healthub/healthub/wiki/Contacts)
 
 ---
+**Social Media Platforms**
+
+[Twitter](https://x.com/hhealthub) | [Mastodon](https://mastodon.social/@hhealthub) | [Reddit](https://www.reddit.com/user/hhealthub/) | [Discord](https://discord.com/invite/mXpSgdMh) | [Stackoverflow](https://stackoverflow.com/users/27241085/user27241085) |
